@@ -4,5 +4,5 @@ This wiki is the main source for information about the software, hardware and de
 # Contents
 1. [Software](https://github.com/AlandSailingRobots/sailingrobot/wiki/Software)
 1. [Hardware](https://github.com/AlandSailingRobots/sailingrobot/wiki/Hardware)
-..* [CAN Bus](https://github.com/AlandSailingRobots/sailingrobot/wiki/CAN-Bus)
+..- [CAN Bus](https://github.com/AlandSailingRobots/sailingrobot/wiki/CAN-Bus)
 1. [Design](https://github.com/AlandSailingRobots/sailingrobot/wiki/Design)
