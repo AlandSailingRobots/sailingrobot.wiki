@@ -6,3 +6,10 @@ This wiki is the main source for information about the software, hardware and de
 1. [Hardware](https://github.com/AlandSailingRobots/sailingrobot/wiki/Hardware)
 ..- [CAN Bus](https://github.com/AlandSailingRobots/sailingrobot/wiki/CAN-Bus)
 1. [Design](https://github.com/AlandSailingRobots/sailingrobot/wiki/Design)
+
+1. First ordered list item
+2. Another item
+⋅⋅* Unordered sub-list. 
+1. Actual numbers don't matter, just that it's a number
+⋅⋅1. Ordered sub-list
+4. And another item.
