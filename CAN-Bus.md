@@ -5,7 +5,19 @@ In this project the CAN Bus is the communication link between the 5V box and the
 
 # Setting Up
 ## Setting Up an Arduino Mega for a CAN Bus
-In order to connect an Arduino to a CAN Bus we use a CAN Bus shield from [Sparkfun](https://www.sparkfun.com/products/13262).
+In order to connect an Arduino to a CAN Bus we use a [CAN Bus shield from Sparkfun](https://www.sparkfun.com/products/13262). The only pins necessary to establish the connection for both ends are listed below.
+
+| CAN Bus Shield| Arduino Mega  |
+| ------------- |:-------------:|
+| GND           | GND           |
+| +3.3V         | +3.3V         |
+| RST           | RESET         |
+| 2             | 2             |
+| 10            | 53            |
+| 11            | 51            |
+| 12            | 50            |
+| 13            | 52            |
+
 
 # Links
 - [Wikipedia](https://en.wikipedia.org/wiki/CAN_bus)
