@@ -16,7 +16,7 @@ Ensure that the terminal resistors marked in the image are connected.
 For debugging, it may sometimes be quicker or easier to use a breadboard bus to connect only the devices needed and check wire voltages. To set up a breadboard bus follow the schematic below.
 TODO:Schematic
 
-Ensure the resistors are 120<p>&Omega;</p>
+<p>Ensure the resistors are 120&Omega;</p>
 
 ## Setting Up an Arduino Mega for a CAN Bus
 In order to connect an Arduino to a CAN Bus we use a [CAN Bus shield from Sparkfun](https://www.sparkfun.com/products/13262). The only pins necessary to establish the connection for both ends are listed below.
