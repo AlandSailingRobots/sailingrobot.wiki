@@ -1,4 +1,3 @@
-<p>I will display &Delta;</p>
 # Overview
 CAN Bus (Control Area Network Bus) is a vehicle bus using a message based protocol which allows multiple nodes to transmit and receive prioritized messages universally and asynchronously across the same bus.
 
@@ -17,7 +16,7 @@ Ensure that the terminal resistors marked in the image are connected.
 For debugging, it may sometimes be quicker or easier to use a breadboard bus to connect only the devices needed and check wire voltages. To set up a breadboard bus follow the schematic below.
 TODO:Schematic
 
-Ensure the resistors are 120(\Omega \)
+Ensure the resistors are 120<p>&Omega</p>
 
 ## Setting Up an Arduino Mega for a CAN Bus
 In order to connect an Arduino to a CAN Bus we use a [CAN Bus shield from Sparkfun](https://www.sparkfun.com/products/13262). The only pins necessary to establish the connection for both ends are listed below.
