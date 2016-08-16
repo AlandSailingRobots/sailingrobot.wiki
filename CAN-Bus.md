@@ -57,7 +57,7 @@ The CAN_HI, CAN_LO, GND and 5V signals can be accessed directly from the board a
 
 
 # CAN Bus Devices
-- [AIS](link)
+- [AIS](https://github.com/AlandSailingRobots/sailingrobot/wiki/AIS)
 - [AHM36A Encoder](link)
 - [Sail Winch]()
 
