@@ -52,6 +52,15 @@ With this set up, the following pins correspond to the following signals on the 
 ### Using the Direct Pins
 The CAN_HI, CAN_LO, GND and 5V signals can be accessed directly from the board as indicated in the image. The direct pins are marked in the reference image. It is important to ensure that the GND signal on the shield is connected to a common ground shared by all devices connected to the bus. The 5V signal is not necessary and may be left disconnected. The CAN HI and LO signals are simply connected to their corresponding rails on the breadboard bus.
 
+# CAN Bus Arduino Library (mcp_can.h)
+
+
+
+# CAN Bus Devices
+- [AIS](link)
+- [AHM36A Encoder](link)
+- [Sail Winch]()
+
 # Links
 - [Wikipedia](https://en.wikipedia.org/wiki/CAN_bus)
 - [Seeed Studio CAN Bus Library](https://github.com/Seeed-Studio/CAN_BUS_Shield)
