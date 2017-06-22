@@ -8,6 +8,7 @@ This wiki is the main source for information about the software, hardware and de
 - [Software](https://github.com/AlandSailingRobots/sailingrobot/wiki/Software)
   - [Message Passing Architecture](https://github.com/AlandSailingRobots/sailingrobot/wiki/Message-Passing-Architecture)
 - [Hardware](https://github.com/AlandSailingRobots/sailingrobot/wiki/Hardware)
+  - [Architecture](https://github.com/AlandSailingRobots/sailingrobot/wiki/Architecture) 
   - [Rasberry Pi](https://github.com/AlandSailingRobots/sailingrobot/wiki/RsPi-Board)
   - [MCP2515 Board](https://github.com/AlandSailingRobots/sailingrobot/wiki/MCP2515-Board)
   - [I2C Bus](https://github.com/AlandSailingRobots/sailingrobot/wiki/I2C-Bus)
