@@ -7,6 +7,7 @@ This wiki is the main source for information about the software, hardware and de
 - [Presentation](https://github.com/AlandSailingRobots/sailingrobot/wiki/Presentation)
 - [Software](https://github.com/AlandSailingRobots/sailingrobot/wiki/Software)
   - [Message Passing Architecture](https://github.com/AlandSailingRobots/sailingrobot/wiki/Message-Passing-Architecture)
+  - [Collision avoidance system](https://github.com/AlandSailingRobots/sailingrobot/wiki/Collision-Avoidance-System)
 - [Hardware](https://github.com/AlandSailingRobots/sailingrobot/wiki/Hardware)
   - [Architecture](https://github.com/AlandSailingRobots/sailingrobot/wiki/Architecture) 
   - [Rasberry Pi](https://github.com/AlandSailingRobots/sailingrobot/wiki/RsPi-Board)
