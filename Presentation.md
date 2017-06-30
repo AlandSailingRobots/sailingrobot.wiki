@@ -13,6 +13,10 @@ Moreover, the sailing robots participate at the [World Robotic Sailing Champions
 
 Nowaday, two robots have been developed on a base of Mini-J hull with different technology.
 
+[[images/AlandSailingRobot/Janet.png]]
+
 Janet is the first boat created with the standardized soft sails of the boat. Including this sailing robot, we have the material base to manage the sails, the rudder and the marine sensors, to communicate. 
+
+[[images/AlandSailingRobot/ASPire.png]]
 
 ASPire is the second boat to be elaborate with a new kind of sail, a wing sail like the [SailDrone](http://saildrone.com/). Also, it brings a new system, a wind vane, provide energy saving on long tacks of sailing.  
