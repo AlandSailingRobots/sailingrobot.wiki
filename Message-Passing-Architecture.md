@@ -1,5 +1,5 @@
 # Overview
-Insert.
+[[images/SoftwareArchitecture/SoftwareFunctionArch.png]]
 
 # How It Works
 The active nodes (purple) keep actively sending messages to the message bus, and those nodes which register that they want a specific node will receive that message as soon as it’s been registered by the message bus.
